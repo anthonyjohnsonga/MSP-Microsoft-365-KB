@@ -104,18 +104,6 @@ See the [Copilot Prompt Investigation Guide](./Microsoft%20Copilot%20Prompt%20In
 
 Compare overlapping evidence by user, device, app, and time. Different counts can reflect different collection sources and processing windows. No result from a single method proves that an app was never used.
 
-## Verification / Testing Checklist
-
-- [ ] Confirm the customer's base, add-on, and per-user entitlements for the selected workflow.
-- [ ] Record pilot users/devices, browsers, app, and test time zone.
-- [ ] Confirm the discovery source received new traffic from the pilot.
-- [ ] Validate the AI app appears in the expected report and time range.
-- [ ] Record unmanaged devices, bypassed traffic, unsupported apps, and browser capture limits.
-- [ ] Verify content visibility separately from website visits or app usage.
-- [ ] Test a permitted app and an approved pilot block/warning before broader enforcement.
-- [ ] Check metered usage before expanding Purview collection.
-- [ ] Save the customer decision, exceptions, owner, and review date in the service ticket.
-
 ## Troubleshooting
 
 | Symptom | Check | Action |

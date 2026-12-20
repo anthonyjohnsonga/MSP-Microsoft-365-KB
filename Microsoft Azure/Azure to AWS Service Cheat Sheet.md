@@ -27,7 +27,6 @@ Use the tables below to identify a comparable service, then check the implementa
 - [Infrastructure as code](#infrastructure-as-code)
 - [Monitoring](#monitoring)
 - [Using this reference in an MSP environment](#using-this-reference-in-an-msp-environment)
-- [Verification checklist](#verification-checklist)
 - [Sources](#sources)
 
 ## Compute
@@ -96,15 +95,6 @@ Use the tables below to identify a comparable service, then check the implementa
 No tenant permissions or paid license are needed to read this reference. Deployments require the appropriate Azure subscription/AWS account permissions and separately billed services. Do not assume comparable service names imply matching pricing, SLAs, regions, quotas, identity models, or licensing.
 
 For each customer, record the Azure tenant/subscription and AWS account/region boundaries. Keep workload identity, resource authorization, and workforce federation separate when translating a design. This is a reference rather than a deployment runbook; rollback is not applicable until an implementation is selected.
-
-## Verification Checklist
-
-- [ ] Confirm the mapping against the linked service documentation for the intended workload.
-- [ ] Check API/engine/protocol compatibility and required features.
-- [ ] Verify regional availability, quotas, network behavior, and access controls.
-- [ ] Estimate the chosen SKU/hosting plan and any security or monitoring add-ons.
-- [ ] Test migration and recovery in a lab before using the comparison as a design decision.
-- [ ] Use the corrected tables rather than the original PNG where they differ.
 
 ## Sources
 

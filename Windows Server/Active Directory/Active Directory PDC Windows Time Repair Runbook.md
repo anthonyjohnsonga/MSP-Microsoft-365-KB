@@ -109,16 +109,6 @@ w32tm /resync /rediscover
 
 For a former PDC or another DC incorrectly marked reliable, also run `w32tm /config /reliable:no /update` and verify the effective configuration. For policy-managed machines, repair the appropriate NT5DS policy instead.
 
-### Verification Checklist
-
-- [ ] Forest-root PDC source is an approved upstream NTP source.
-- [ ] PDC effective configuration shows `Type: NTP` and the intended peers.
-- [ ] Status shows a recent successful synchronization, acceptable offset for the customer's requirements, and no unsynchronized leap indicator (`3`). Leap indicator `0` is typical; it alone does not prove health.
-- [ ] Other DCs and sampled domain members show `Type: NT5DS` and a healthy domain source; trace the chain to the forest-root PDC.
-- [ ] The PDC no longer selects the VM provider or a free-running/local clock.
-- [ ] Recheck after policy refresh and a suitable observation period; inspect **Event Viewer > Windows Logs > System** for Time-Service errors.
-- [ ] Record the final configuration and follow up with the role-aware baseline so a future PDC transfer does not leave stale manual settings.
-
 ## 6. Troubleshooting and Rollback
 
 | Symptom | Action |

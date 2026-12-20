@@ -139,19 +139,6 @@ For an approved broad collection use case, Microsoft documents selecting AI loca
 
 Insider Risk Management correlates signals to identify risk. It does not provide an exhaustive prompt log. See [policy templates](https://learn.microsoft.com/en-us/purview/insider-risk-management-policy-templates), [policy indicators](https://learn.microsoft.com/en-us/purview/insider-risk-management-settings-policy-indicators), and [investigation permissions](https://learn.microsoft.com/en-us/purview/insider-risk-management-permissions).
 
-## Verification / Testing Checklist
-
-- [ ] Confirm the customer tenant, pilot users, license assignments, and selected Copilot workload.
-- [ ] Record the test prompt, app, timestamp, and time zone without using customer secrets.
-- [ ] Confirm a known retained interaction is searchable in the expected mailbox.
-- [ ] Verify DSPM distinguishes a website visit from an AI interaction with available content.
-- [ ] Verify a permitted content viewer can read captured text and a dashboard-only reviewer cannot.
-- [ ] Confirm the Communication Compliance reviewer can open the pilot match.
-- [ ] For insider risk, validate the selected trigger and indicators rather than expecting every prompt to alert.
-- [ ] Record ingestion delays, actual coverage, and any missing data in the customer ticket.
-- [ ] Check usage/billing for metered collection before expanding scope.
-- [ ] Remove temporary access and pilot configuration when testing ends.
-
 ## Troubleshooting
 
 | Symptom | Likely cause | Action |

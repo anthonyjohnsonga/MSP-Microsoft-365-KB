@@ -150,15 +150,6 @@ Verify the service returns to Running and fresh logs show the intended work. A r
 
 For any assignment, detection, script, or network change, save the previous values, change one variable in a pilot group, and restore the prior configuration if results worsen. Do not use Wipe, Retire, unenrollment, or a broad compliance exclusion as a delivery diagnostic.
 
-## Verification Checklist
-
-- [ ] Correct customer tenant, device, user, cloud, and region confirmed.
-- [ ] Notification/check-in and assignment processing observed with timestamps.
-- [ ] Effective local setting, app detection, or script outcome verified.
-- [ ] Result upload and portal report independently checked.
-- [ ] Custom compliance and inventory expectations match documented limitations.
-- [ ] Temporary diagnostic changes reverted; pilot scope retained until validated.
-
 ## 8. Escalation Evidence
 
 Keep device identifiers, tenant details, raw logs, and diagnostic packages in the customer's approved private support location. For escalation, include OS/IME versions, action time and time zone, affected workload, sanitized error codes, assignment/filter details, network path, and a comparison with a working device. Export the relevant MDM events and IME logs; use the portal's app **Installation details > Collect logs** when available. Attach raw packages privately to the support case, never to this public KB.

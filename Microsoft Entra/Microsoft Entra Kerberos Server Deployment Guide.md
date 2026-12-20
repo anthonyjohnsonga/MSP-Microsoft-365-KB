@@ -287,18 +287,6 @@ Use the appropriate ADML language folders for administrators. Reopen Group Polic
 
 6. Verify a full AD `krbtgt` ticket, a `cifs` service ticket for the server, and access without a password prompt. The partial ticket and successful Hello provisioning alone are insufficient.
 
-## Verification Checklist
-
-- [ ] Correct customer tenant, forest, domain, and cloud endpoint confirmed.
-- [ ] Existing-object check completed successfully before any creation.
-- [ ] AD user and computer objects found in the intended domain.
-- [ ] On-premises and cloud IDs, domain names, key versions, and key timestamps match.
-- [ ] Generic blank `UpdatedOn` treated as an observation, not a documented health criterion.
-- [ ] Client policy and provisioning completed with the chosen management source.
-- [ ] Standard pilot user signs in with Hello and receives a partial on-premises ticket.
-- [ ] Full AD TGT, resource service ticket, and prompt-free authorized access verified.
-- [ ] Key maintenance and recovery ownership recorded for the customer.
-
 ## Troubleshooting
 
 | Symptom | Action |

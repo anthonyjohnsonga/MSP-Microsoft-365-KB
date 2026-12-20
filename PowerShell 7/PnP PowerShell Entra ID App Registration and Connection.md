@@ -158,19 +158,6 @@ Then `Connect-PnPOnline -Url "https://contoso.sharepoint.com" -Interactive` work
 
 ---
 
-## Verification / Testing Checklist
-
-- [ ] `$PSVersionTable` shows PSEdition `Core`, PSVersion 7.4 or higher
-- [ ] `Get-Module PnP.PowerShell -ListAvailable` returns a 3.x version
-- [ ] The app appears under **Entra admin center > Applications > App registrations** with the name you gave it
-- [ ] **API permissions** shows green "Granted for \<tenant\>" against each permission
-- [ ] **Authentication** shows a `http://localhost` redirect URI under *Mobile and desktop applications*
-- [ ] `Connect-PnPOnline` completes with no error and `Get-PnPContext` returns a context
-- [ ] `Get-PnPWeb` returns the expected site title
-- [ ] The client ID is recorded in client documentation
-
----
-
 ## Troubleshooting
 
 | Symptom | Likely cause | Fix |

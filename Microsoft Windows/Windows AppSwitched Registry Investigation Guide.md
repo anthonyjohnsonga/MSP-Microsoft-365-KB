@@ -140,14 +140,7 @@ finally {
 
 ---
 
-## Verification / Testing Checklist
-
-- [ ] Device, Windows build, target SID, and profile path are recorded.
-- [ ] The hive belongs to the affected account rather than the RMM or administrator account.
-- [ ] Application counters are distinguished from PowerShell metadata.
-- [ ] Other available evidence is correlated and attribution/timestamp limits are documented.
-- [ ] Any hive mounted by this procedure was successfully unloaded.
-- [ ] Original evidence is preserved and customer data is stored in the approved case location.
+## Lab Validation and Cleanup
 
 **Lab validation:** In a disposable test profile on the relevant Windows build, compare a known application's counter before and after taskbar interactions. Record observations before relying on exact behavior. Do not experiment on an evidence profile.
 

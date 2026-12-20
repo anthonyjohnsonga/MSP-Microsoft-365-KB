@@ -63,17 +63,6 @@ dsregcmd /status
 
 ---
 
-## Verification / Testing Checklist
-
-- [ ] Device shows **Retired** and is deleted from Company A's Entra ID.
-- [ ] `dsregcmd /status` → `AzureAdJoined : NO` after `dsregcmd /leave` and reboot.
-- [ ] `dsregcmd /status` → `AzureAdJoined : YES` with Company B's `TenantId`.
-- [ ] Device appears in Company B's Intune and shows compliant / policies applied.
-- [ ] Autopilot registration under Company A is removed (no old-tenant re-provisioning).
-- [ ] OneDrive reconfigured and syncing under the Company B account.
-
----
-
 ## Open Question Before Execution
 
 Confirm whether this machine is **also on-prem AD-joined (hybrid)** or purely cloud Entra-joined. If hybrid, the sequence needs an extra safeguard so `dsregcmd /leave` doesn't disturb the local domain trust — leave the on-prem domain separately and coordinate with the source tenant's Entra Connect / Cloud Sync before running the leave.

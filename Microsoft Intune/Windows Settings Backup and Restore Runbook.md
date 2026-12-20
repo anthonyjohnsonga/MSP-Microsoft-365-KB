@@ -272,16 +272,7 @@ Remove-WindowsBackup -UserId user@contoso.com
 - [ ] Export first with `Get-WindowsBackup` if the client's retention policy requires it.
 - [ ] Delete before or alongside removing the user's licenses and account.
 
-## 8. Verification Checklist and Rollback
-
-- [ ] Pilot device meets OS, join-state, user-sign-in, and cloud requirements.
-- [ ] Intune profile and per-setting status show the intended settings without conflicts.
-- [ ] Effective baseline policies do not disable the five prerequisites in Section 1.
-- [ ] User runs an on-demand backup in the Windows Backup app; status and tenant backup timestamps confirm new data.
-- [ ] On a separate pilot target, the same user and tenant can select the expected source backup during supported OOBE or first sign-in.
-- [ ] Required sample settings restore; Store app experience, OneDrive files, and Intune app/policy deployment are checked separately.
-- [ ] Shared/VDI exclusions and explicit disable policies are effective where needed.
-- [ ] Any Conditional Access change is tested and documented, with expected protections still enforced.
+## 8. Rollback
 
 To roll back the rollout:
 

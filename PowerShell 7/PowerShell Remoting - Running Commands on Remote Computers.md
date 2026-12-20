@@ -248,18 +248,6 @@ Credentials do not forward past the first remote machine. Inside a remote sessio
 
 ---
 
-## Verification / Testing Checklist
-
-- [ ] `Test-WSMan -ComputerName CN-WS1` returns identity info rather than an error
-- [ ] `Get-Service WinRM -ComputerName CN-WS1` (5.1) or via `Invoke-Command` shows **Running**, StartType **Automatic**
-- [ ] `Test-NetConnection CN-WS1 -Port 5985` succeeds
-- [ ] `Invoke-Command -ComputerName CN-WS1 -ScriptBlock { $env:COMPUTERNAME }` returns the *remote* name
-- [ ] `Enter-PSSession CN-WS1` changes the prompt to `[CN-WS1]:`
-- [ ] If PS7 is required: `Invoke-Command ... { $PSVersionTable.PSVersion }` reports 7.x, not 5.1
-- [ ] `Get-PSSession` is empty after you finish (no orphaned sessions)
-
----
-
 ## Troubleshooting
 
 | Symptom | Likely cause | Fix |

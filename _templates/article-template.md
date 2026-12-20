@@ -55,15 +55,6 @@ sections ("## Layer 1 — ...") for a layered/topic guide. Within a section:
 
 ---
 
-## Verification / Testing Checklist
-
-<!-- How to confirm it actually worked. A checkbox list reads well. -->
-
-- [ ] ...
-- [ ] ...
-
----
-
 ## Troubleshooting
 
 <!-- Symptom → likely cause → fix. A table scales as the article grows. -->

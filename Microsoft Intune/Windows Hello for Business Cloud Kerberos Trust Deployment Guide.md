@@ -107,17 +107,6 @@ If WHfB is already effectively enabled, only cloud trust needs adding. Peter van
 
 See [deployment, migration, and limitations](https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/deploy/hybrid-cloud-kerberos-trust).
 
-## Verification Checklist
-
-- [ ] Correct customer tenant, AD domains, and pilot assignments verified.
-- [ ] Entra Kerberos infrastructure and identity attributes validated.
-- [ ] GPO/CSP and certificate trust conflicts resolved.
-- [ ] Intune reports successful application; user provisions and signs in with Hello.
-- [ ] Partial ticket, full AD TGT, and target service ticket verified.
-- [ ] Authorized share works without a password prompt.
-- [ ] Hybrid first sign-in and subsequent offline unlock tested where applicable.
-- [ ] Recovery method and pilot rollback documented before broad rollout.
-
 ## Troubleshooting
 
 | Symptom | Check and action |

@@ -146,18 +146,6 @@ Confirm with `gpresult /h` or the Intune device configuration report before assu
 
 ---
 
-## Verification / Testing Checklist
-
-- [ ] `Get-ItemProperty "HKLM:\SOFTWARE\Policies\Microsoft\Windows\OneDrive"` no longer returns `DisableFileSyncNGSC` (or returns `0`)
-- [ ] The policy source is identified and corrected — GPO set to **Disabled**, or the Intune assignment removed
-- [ ] OneDrive launches non-elevated and stays running past ~30 seconds
-- [ ] `%LOCALAPPDATA%\Microsoft\OneDrive\logs\OD4` is now being written to
-- [ ] OneDrive completes sign-in and the cloud icon appears in the notification area
-- [ ] The OneDrive folder appears in the File Explorer navigation pane
-- [ ] Re-check after a reboot and a `gpupdate /force` — confirms nothing re-applies the value
-
----
-
 ## Troubleshooting
 
 | Symptom | Likely cause | Fix |

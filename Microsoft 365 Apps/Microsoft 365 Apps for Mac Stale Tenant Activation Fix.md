@@ -106,18 +106,6 @@ ls -la /Library/Preferences/com.microsoft.office.licensingV2.plist
 
 Expect: new address, new tenant GUID, and `licensingV2.plist` **now exists**. That file is only written on successful activation — if it's still missing, activation didn't complete.
 
-### Verification checklist
-
-- [ ] `OfficeActivationEmailAddress` returns the **current** UPN
-- [ ] `TenantIDKey` returns the **new** tenant GUID
-- [ ] `/Library/Preferences/com.microsoft.office.licensingV2.plist` exists
-- [ ] Word opens an existing document and allows editing and saving
-- [ ] Excel and PowerPoint show the same (they share the licensing state)
-- [ ] Outlook still connects and no re-auth loop appears
-- [ ] No `<OLD-USER-GUID>_ADAL-*` keys remain in `defaults read com.microsoft.office`
-
----
-
 ## If that doesn't do it
 
 Clear the license files and keychain, then repeat steps 3–4:

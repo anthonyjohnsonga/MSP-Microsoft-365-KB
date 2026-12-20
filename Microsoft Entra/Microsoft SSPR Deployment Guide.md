@@ -146,20 +146,7 @@ SSPR/MFA registration itself is a spray-attack target — don't deploy SSPR with
 
 ---
 
-## 6. Testing Checklist
-
-- [ ] Confirm tenant licensing covers the SSPR tier you're deploying
-- [ ] Register a non-admin pilot user at `aka.ms/ssprsetup`
-- [ ] Reset that user's password at `aka.ms/sspr` (incognito/InPrivate window)
-- [ ] For hybrid: confirm the new password authenticates on-prem (test against a DC-bound resource, not just cloud apps)
-- [ ] Confirm reset/notification email fires
-- [ ] From a non-trusted IP, confirm registration is blocked per the CA policy
-- [ ] From a trusted IP, confirm registration proceeds normally
-- [ ] If writeback: test via the Entra admin center reset path AND the end-user self-reset path — these are the two supported paths; don't assume M365 admin center behaves the same way
-
----
-
-## 7. Sources
+## 6. Sources
 
 - Microsoft Learn: [Plan a Microsoft Entra SSPR deployment](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-deploy)
 - Microsoft Learn: [Tutorial: Enable Microsoft Entra SSPR](https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-sspr)

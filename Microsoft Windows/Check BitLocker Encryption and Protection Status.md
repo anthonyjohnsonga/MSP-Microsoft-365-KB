@@ -59,14 +59,6 @@ Replace `C:` with the actual target drive letter, such as `D:` for a data volume
 
 For a volume expected to be protected, confirm completed encryption and **Protection On**, then compare the remaining fields with policy. If encryption is still running, recheck later and record progress. Output labels vary by Windows language.
 
-## Verification / Testing Checklist
-
-- [ ] The correct endpoint and drive letters were inspected from an elevated session.
-- [ ] Every required volume was reviewed independently.
-- [ ] Conversion progress, protection state, and encryption method were compared with customer requirements.
-- [ ] Any unexpected state was recorded and referred to the appropriate encryption-management process.
-- [ ] Recovery-key backup was verified separately where required; local status alone was not accepted as evidence of escrow.
-
 ## Troubleshooting
 
 | Symptom | Check / next action |

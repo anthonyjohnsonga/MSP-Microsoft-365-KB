@@ -57,14 +57,6 @@ If the profile is missing after elevation, return to [Part 1](./Windows%20Wirele
 
 The saved value may be outdated if the network password changed after the profile was saved. Displaying a key does not prove it currently grants access.
 
-## Verification / Testing Checklist
-
-- [ ] The selected profile belongs to the authorized support task.
-- [ ] The correct profile and interface were used in an elevated session.
-- [ ] A shared key was displayed, or its absence was explained by the profile/authentication context.
-- [ ] Any connection test was approved and planned to avoid disrupting remote access.
-- [ ] No secret was retained in terminal captures, ticket attachments, or repository content.
-
 ## Troubleshooting
 
 | Symptom | Check / next action |

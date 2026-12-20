@@ -105,15 +105,6 @@ Replace the example with a healthy writable DC in the workstation's domain. The 
 
 5. Verify authorized access to a domain resource and record the result. Close the repair session when finished.
 
-## Verification / Testing Checklist
-
-- [ ] The target was an AD domain-joined workstation, not a domain controller or Entra-only device.
-- [ ] DNS, DC discovery, and required network connectivity were confirmed.
-- [ ] Repair completed and a fresh secure-channel test returned `True`.
-- [ ] The workstation restarted and domain sign-in was tested with DC connectivity.
-- [ ] An authorized domain resource is accessible.
-- [ ] The ticket records the method, selected DC if specified, errors, and verification results without credentials.
-
 ## Troubleshooting
 
 | Symptom | Check / next action |

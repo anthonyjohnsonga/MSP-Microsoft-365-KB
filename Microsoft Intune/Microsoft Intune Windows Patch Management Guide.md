@@ -112,15 +112,6 @@ Get-WindowsUpdateLog
 
 The generated log is static: regenerate it after reproducing the failure. Review `%windir%\Logs\CBS\CBS.log` for installation failures and `C:\ProgramData\USOShared\Logs` for update orchestration evidence. Store logs privately and sanitize before sharing. [Windows Update logs][logs]
 
-Verification checklist:
-
-- [ ] Correct tenant, licenses, device ownership, and assignment groups recorded.
-- [ ] Effective policy matches the intended ring and feature target.
-- [ ] Installed OS build/update verified locally and reconciled with reporting.
-- [ ] Required restart completed; business applications and hardware passed pilot checks.
-- [ ] Failed, stale, offline, and inapplicable devices have assigned follow-up owners.
-- [ ] Pause/resume and recovery decisions documented in the change record.
-
 ## 7. Pause, Recover, and Hand Over
 
 Use the ring's **Pause** action for the affected update type while investigating; its maximum period is 35 days. Delivery is asynchronous, so devices may install before receiving the pause. Resume deliberately and verify client state. [Ring actions][rings]

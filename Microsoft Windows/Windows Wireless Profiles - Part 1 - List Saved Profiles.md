@@ -53,13 +53,6 @@ netsh wlan show profile name="Example WiFi" interface="Wi-Fi"
 
 The interface and profile names in these examples are illustrative. If authorized key inspection is needed, continue to [Part 2](./Windows%20Wireless%20Profiles%20-%20Part%202%20-%20View%20a%20Saved%20Wi-Fi%20Password.md).
 
-## Verification / Testing Checklist
-
-- [ ] The correct endpoint and user context were selected.
-- [ ] The intended saved profile and interface were identified.
-- [ ] Profile details match the expected network and authentication method.
-- [ ] No customer-specific output was added to the public knowledge base.
-
 ## Troubleshooting
 
 | Symptom | Check / next action |

@@ -35,7 +35,7 @@ The repository owner has confirmed that the recovery approach in the original dr
 
 1. Sign in using an available alternative method.
 2. Open **Settings > Accounts > Sign-in options > PIN (Windows Hello) > I forgot my PIN**.
-3. Complete identity verification and configure a new PIN. If the reset completes, go to the verification checklist.
+3. Complete identity verification and configure a new PIN. If the reset completes, confirm the user can sign out and back in with the new PIN.
 4. If reset is unavailable or fails because enrollment is damaged, continue to section 2.
 
 For managed deployments, check the customer's [PIN reset configuration and connectivity requirements](https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/pin-reset). Reset behavior depends on whether destructive or non-destructive recovery is configured.
@@ -80,16 +80,6 @@ Use this fallback when the normal reset and container command cannot resolve the
 For Intune-managed cloud Kerberos trust deployments, use the [Windows Hello for Business Cloud Kerberos Trust Deployment Guide](../Microsoft%20Intune/Windows%20Hello%20for%20Business%20Cloud%20Kerberos%20Trust%20Deployment%20Guide.md) to check policy and on-premises resource access.
 
 ---
-
-## Verification / Testing Checklist
-
-- [ ] The affected user can sign out and sign back in with the new PIN.
-- [ ] Configured biometric sign-in works after enrollment.
-- [ ] Required work applications and on-premises resources remain accessible.
-- [ ] Affected passkey-protected services are accessible and replacement credentials are registered.
-- [ ] Other users on a shared endpoint can sign in after manual NGC removal.
-- [ ] Any temporary permission changes are resolved; no broad access was granted to the parent folder.
-- [ ] The ticket records the method used, command result, and sign-in verification.
 
 ## Recovery and Rollback
 

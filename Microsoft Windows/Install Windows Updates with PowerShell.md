@@ -132,16 +132,6 @@ Get-WURebootStatus -Silent
 
 The silent reboot-status check returns a Boolean. If a restart is needed, arrange it in the approved window, reconnect afterward, and scan the same source again. Additional updates can become applicable after a restart.
 
-## Verification / Testing Checklist
-
-- [ ] The correct endpoint, administrative context, and approved module version were confirmed.
-- [ ] The scan used the approved update source and updates were reviewed before acceptance.
-- [ ] Installation results and history show the intended updates succeeded; failures were recorded.
-- [ ] Any required restart completed and remote access recovered.
-- [ ] A follow-up scan of the same source was reviewed for remaining applicable updates.
-- [ ] Key user applications and endpoint services work after maintenance.
-- [ ] The PowerShell session was closed to remove any process-scoped execution-policy change.
-
 ## Recovery and Rollback
 
 There is no single rollback for a batch of Windows updates. Identify the failing KB and use its Microsoft release notes and supported uninstall/recovery procedure; some updates cannot be removed. Confirm backups and the customer's recovery path before installation rather than relying on uninstall availability.

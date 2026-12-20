@@ -64,16 +64,6 @@ The Microsoft references explain the associated behavior and Windows settings. T
 
 Microsoft documents these behaviors through [SystemParametersInfo](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-systemparametersinfow). Validate the direct registry workaround on the affected build after a fresh sign-in.
 
-## Verification / Testing Checklist
-
-- [ ] The change was applied to the affected user's hive.
-- [ ] Original values, types, existence, and taskbar setting state were recorded.
-- [ ] The original application and action were tested after signing out and back in.
-- [ ] Taskbar flashing meets the user's needs.
-- [ ] Background applications do not cause unwanted focus interruptions.
-- [ ] Values remain as intended after policy processing and a fresh sign-in.
-- [ ] Unhelpful changes were rolled back and the outcome was recorded in the ticket.
-
 ## Rollback
 
 1. Open Registry Editor in the same user's session and return to the Desktop key.

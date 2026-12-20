@@ -120,19 +120,6 @@ Defines what categories of content get blocked. Enforced by Network Protection.
 
 ---
 
-## Verification Checklist
-
-Use this checklist to confirm Network Protection is active on a given machine.
-
-| Check | Location | Expected Result |
-|---|---|---|
-| Device appears in MDE inventory | security.microsoft.com > Device Inventory | Status: Active |
-| EDR onboarding policy applied | Intune > Endpoint Security > EDR > Device Status | Succeeded |
-| Network Protection set to Block | Intune > Endpoint Security > ASR > Device Status | Succeeded |
-| Sense service running on endpoint | PowerShell or Services | Running |
-
----
-
 ## On-Device Verification (PowerShell)
 
 Run these on the endpoint to confirm the configuration locally:
