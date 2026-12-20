@@ -48,15 +48,6 @@ This resets the local profile and requires adding accounts again; it is more tha
 
 Do not substitute `outlook.exe`; classic Outlook uses different profile-management procedures.
 
-## 3. Verify the Result
-
-- [ ] The intended accounts are configured in new Outlook.
-- [ ] Mail folders and calendar items synchronize as expected.
-- [ ] An approved test message sends and a reply is received.
-- [ ] The original issue no longer occurs after closing and reopening new Outlook.
-- [ ] Required shared or delegated mailboxes are accessible.
-- [ ] The ticket records the reset result and any remaining errors.
-
 ## Recovery and Rollback
 
 There is no undo step for this local profile reset. Recovery consists of adding accounts again, allowing server data to synchronize, and checking required preferences. This procedure does not delete the server mailbox, but server synchronization cannot recover content that existed only locally and was not preserved before the reset.

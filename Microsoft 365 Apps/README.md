@@ -16,7 +16,7 @@ Word/Excel/PowerPoint stuck in "Ready to View Documents" view-only mode on a Mac
 **Scope:** Reset the affected user's local profile and reconfigure accounts<br>
 **Last Updated:** October 2026
 
-Reset new Outlook with `olk.exe --clearLocalState`, prepare account access and local-only content, add accounts again, and verify synchronization and mail flow. Includes user-context guidance, troubleshooting, and recovery limitations.
+Reset new Outlook with `olk.exe --clearLocalState`, prepare account access and local-only content, and add accounts again. Includes user-context guidance, troubleshooting, and recovery limitations.
 
 ## Topics Covered
 

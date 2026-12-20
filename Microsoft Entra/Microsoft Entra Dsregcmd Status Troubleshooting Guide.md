@@ -118,14 +118,7 @@ Inspect the resulting archive before sharing; it contains device, policy, certif
 
 These articles were reviewed as published sources; the MVPs did not personally review this guide. Their award credentials are linked under Sources.
 
-## 6. Verification, Recovery, and MSP Handover
-
-- [ ] Customer tenant and device identity matched in the private case record.
-- [ ] Affected-user and elevated captures clearly distinguished.
-- [ ] Error code, phase, timestamp, and accompanying server message preserved.
-- [ ] Join, PRT, MDM enrollment, and application access evaluated separately.
-- [ ] Actual failing operation retested after any separately approved repair.
-- [ ] Shared exports sanitized; raw evidence retained only under the customer's retention policy.
+## 6. Recovery and MSP Handover
 
 **Rollback:** The status and proxy-display commands change no join or policy configuration. Diagnostic collection creates an archive that can be removed according to the customer's evidence-retention rules. No join removal, TPM clearing, certificate deletion, enrollment reset, or BrokerPlugin repair is part of this guide. If a repair is required, document its scope and recovery steps in a separate change record before executing it.
 
